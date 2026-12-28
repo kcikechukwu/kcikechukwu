@@ -2,45 +2,50 @@
 
 ### Full-Stack Web Developer · Web Application Engineer
 
-I build thoughtful, reliable web experiences for businesses, creators, and digital products. My work covers the complete web development process—from shaping responsive user interfaces to implementing backend functionality and preparing projects for deployment.
+I build modern web applications and digital experiences for businesses, creators, and online products—from responsive user interfaces to backend services, data, authentication, and deployment.
 
-**Explore my work:** [kcikechukwu.vercel.app](https://kcikechukwu.vercel.app)
+**Official portfolio:** [kcikechukwu.vercel.app](https://kcikechukwu.vercel.app)
 
 ---
 
 ## What I Build
 
-- **Business & Portfolio Websites** — Professional websites that communicate clearly and work across devices.
-- **Web Applications** — Interactive applications built around practical user and business needs.
-- **Dashboards & Admin Systems** — Interfaces for managing information, content, and workflows.
-- **Booking & Management Platforms** — Web-based tools that help organize services and operations.
-- **E-commerce Experiences** — Product-focused storefronts and shopping interfaces.
-- **Website Optimization** — Responsive improvements, search visibility, metadata, and structured data.
+- **Business & Portfolio Websites** — Professional, responsive websites for brands and individuals.
+- **Full-Stack Web Applications** — Interactive products supported by custom backend services.
+- **Dashboards & Management Systems** — Interfaces for managing data, users, and workflows.
+- **E-commerce & Booking Platforms** — Practical online experiences for products and services.
+- **Web Optimization** — Performance, accessibility, deployment, and search visibility improvements.
 
-## Engineering Focus
+## Core Technology Stack
 
-I work across frontend and backend development, connecting polished interfaces with functional application logic.
+I use a consistent JavaScript-based stack across my application projects, with tools selected for clear separation of responsibilities and maintainable development.
 
-- Frontend development and responsive interface engineering
-- Backend development and server-side application logic
-- Data storage and application integration
-- SEO implementation and web performance
-- Deployment, maintenance, and iterative improvements
+| Area | Technologies |
+|---|---|
+| Frontend | React.js, Tailwind CSS |
+| Backend & API | Node.js, Express.js |
+| Database | Turso (SQLite), raw SQL, `@libsql/client` |
+| Authentication | bcrypt, JWT, Google OAuth |
+| Media & Storage | Cloudinary, YouTube |
+| Payments | Paystack |
+| Deployment | Vercel (frontend), Render (backend) |
+| Configuration | Environment variables (`.env`) |
+| Development Tools | Git, GitHub, Cursor, Meta AI |
 
-## Technology
+### How I Structure Applications
 
-**Frontend**  
-HTML5 · CSS3 · JavaScript (ES6+)
+React components power the user interface. The frontend communicates with an Express API, where application logic, authentication, and database operations are handled. Turso stores application data, while media files are hosted separately through Cloudinary or YouTube. Paystack handles payment processing, and deployments are managed through Vercel and Render.
 
-**Backend & Data**  
-Node.js · Express.js · SQLite
-
-**Other Tools & Platforms**  
-Git · GitHub · Capacitor · Vercel · Netlify
+**My engineering principles:**
+- Build reusable, modular components and maintain a clear project structure.
+- Keep database access and sensitive operations on the backend.
+- Store media in dedicated media services rather than in the application database.
+- Keep secret credentials out of source control and configure them through environment variables.
+- Use AI tools as development assistants while reviewing and understanding the code.
 
 ## Selected Projects
 
-A few projects from my development work:
+A selection of projects from my development work:
 
 - [**Kc Ikechukwu Portfolio**](https://kcikechukwu.vercel.app) — My professional portfolio and online presence.
 - [**Joyce Makeup Studio**](https://github.com/kcikechukwu/joycemakeupstudio) — A website project for a beauty business.
@@ -49,7 +54,7 @@ A few projects from my development work:
 
 ## Find Me Across the Web
 
-These are my official profiles and online channels, also referenced by the identity links on my website.
+These are my official profiles and online channels, also linked through the identity information on my website.
 
 - **Official Website:** [kcikechukwu.vercel.app](https://kcikechukwu.vercel.app/)
 - **Facebook:** [Kc Ikechukwu](https://www.facebook.com/profile.php?id=100082920341963)
