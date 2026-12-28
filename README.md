@@ -47,13 +47,21 @@ A few projects from my development work:
 - [**ShoeMix**](https://github.com/kcikechukwu/shoemix) — An e-commerce website project.
 - [**Learn1x**](https://github.com/kcikechukwu/learn1x) — A web development project.
 
-## Connect
+## Find Me Across the Web
 
-- **Portfolio:** [kcikechukwu.vercel.app](https://kcikechukwu.vercel.app)
-- **LinkedIn:** [linkedin.com/in/kcikechukwu](https://www.linkedin.com/in/kcikechukwu)
-- **Dev.to:** [dev.to/kc_ikechukwu](https://dev.to/kc_ikechukwu)
+These are my official profiles and online channels, also referenced by the identity links on my website.
+
+- **Official Website:** [kcikechukwu.vercel.app](https://kcikechukwu.vercel.app/)
+- **Facebook:** [Kc Ikechukwu](https://www.facebook.com/profile.php?id=100082920341963)
+- **Threads:** [@kc.ikchukwu](https://www.threads.com/@kc.ikchukwu)
 - **Instagram:** [@kc.ikchukwu](https://www.instagram.com/kc.ikchukwu)
+- **TikTok:** [@kcikechukwu](https://www.tiktok.com/@kcikechukwu)
+- **X:** [@kc_ikechukwu](https://x.com/kc_ikechukwu)
 - **GitHub:** [@kcikechukwu](https://github.com/kcikechukwu)
+- **DEV Community:** [kc_ikechukwu](https://dev.to/kc_ikechukwu)
+- **LinkedIn:** [Kc Ikechukwu](https://www.linkedin.com/in/kcikechukwu)
+- **WhatsApp:** [Message me](https://wa.me/2347040319882)
+- **YouTube:** [@kc_ikechukwu](https://m.youtube.com/@kc_ikechukwu)
 
 ---
 
